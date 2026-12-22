@@ -1,8 +1,4 @@
-Replication materials for Backlash and Judicial Restraint: Evidence from the European Court of Human Rights. The replication materials include three sets of files: 
-
-1. "IdealPointEstimatesReplication.R" estimated the ideal points based on the data in "coalitions.csv". The model takes a while to run. The ideal points are stored in "idealpointestimates.csv." "posterior.rda"" contains the full posterior distribution, "CutPoints.RData" contains the cut points, and "Discrimination parameters.RDATA" contains the discrimination parameters. 
-
-2. Using "idealpointestimates.csv." and "JudgeInfo.RDATA", "IdealPointFigures.R" replicates figures 1 and 2 from the article. 
-
-3. Using "judgments.Rda", "ReplicationCodeJudgmentAnalysis" replicates the remaining figures in the article as well as the additional results in the Supplementary Materials. Note that the genetic matching algorithm takes a while to run. For convenience, the results from the genetic matching are provided in "GeneticMatches16January2020.RData". 
-
+My codebook has been attached a PDF
+I have attacked the code I created labelled: judicial politics R code.R
+I have attached the newspaper coding Excel spreadsheet as coding1.csv
+all the other files should be those downloaded from the Stiansen and Voeten’s 2020 paper's database, but can be more easily found on: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/H39FCV
